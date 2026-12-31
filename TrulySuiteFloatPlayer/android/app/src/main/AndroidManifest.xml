@@ -2,7 +2,7 @@
     <!-- YouTube's player and the browser. The app asks for nothing else. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:label="Float Player by Truly"
+        android:label="Surf and Float Browser"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
@@ -15,6 +15,16 @@
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
             android:hardwareAccelerated="true"
             android:windowSoftInputMode="adjustResize">
+            <!-- The floating window's first size (the user, 2026-12-30: "make
+                 the default size 75 percent of the smallest screen
+                 dimension"). Android has no such setting: it starts the
+                 window at the least size an activity names, and then lets
+                 nobody pinch it smaller. One number for every phone: 75% of
+                 the user's, 443 dp wide; 16:9, and a page to read gets the
+                 same width. -->
+            <layout
+                android:minWidth="332dp"
+                android:minHeight="187dp" />
             <!-- Specifies an Android theme to apply to this Activity as soon as
                  the Android process has started. This theme is visible to the user
                  while the Flutter UI initializes. After that, this theme continues

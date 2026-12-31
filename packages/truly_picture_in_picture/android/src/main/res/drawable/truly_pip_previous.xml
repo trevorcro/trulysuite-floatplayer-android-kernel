@@ -1,0 +1,30 @@
+<!-- Truly One's circle icon (truly_ui's TrulyActionCircle: a tint, a thin ring,
+     the glyph), as the user asked, 2026-12-30: "make them look more modern,
+     like our truly one circle icons". Drawn to the box's edges: Android's
+     floating window draws every button's icon in 20 dp, in white (only how
+     see-through each part is counts), and places it itself. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.25"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M12,0.9a11.1,11.1 0 1,1 0,22.2a11.1,11.1 0 1,1 0,-22.2z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M16.4,7.6L9.9,12L16.4,16.4z" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7,7.4V16.6" />
+</vector>

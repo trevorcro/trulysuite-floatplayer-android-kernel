@@ -4,7 +4,7 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Float Player by Truly (the user asked, 2026-12-29).
+// Surf and Float Browser (the user asked, 2026-12-29).
 android {
     namespace = "com.trulysuite.floatplayer"
     compileSdk = 37

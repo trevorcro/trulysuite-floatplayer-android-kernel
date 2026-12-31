@@ -7,7 +7,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Float Player by Truly</string>
+	<string>Surf and Float Browser</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -32,6 +32,8 @@
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>trulyfloat</string>
+				<!-- A Truly Suite Launcher opens the app by it. -->
+				<string>com.trulysuite.floatplayer</string>
 			</array>
 		</dict>
 	</array>
